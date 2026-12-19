@@ -17,7 +17,7 @@ curl -fsSL "$url/data/test_inputs.jsonl" -o data/test_inputs.jsonl
 
 ## Получение ответов
 
-Скачайте [adapter.zip из релиза hw03](https://github.com/pgn55555/llm-girafeai-course/releases/download/hw03/adapter.zip) в текущий каталог. В архиве лежат веса LoRA и конфигурация адаптера.
+Скачайте [adapter.zip из релиза hw03](https://github.com/pgn55555/llm-girafeai-course/releases/tag/hw3) в текущий каталог. В архиве лежат веса LoRA и конфигурация адаптера.
 
 ```bash
 unzip -o adapter.zip -d adapter
