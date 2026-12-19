@@ -1,0 +1,7 @@
+*.zip
+adapter/
+data/
+hw03_results/
+__pycache__/
+.ipynb_checkpoints/
+score.py
